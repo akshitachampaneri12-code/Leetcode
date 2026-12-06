@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0162-find-peak-element) |
+| [0217-contains-duplicate](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Two Pointers
@@ -93,5 +95,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/akshitachampaneri12-code/Leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
